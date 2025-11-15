@@ -1,4 +1,4 @@
-<html><head></head><body><p>Here is the <strong>pure, clean Markdown version</strong> with no extra commentary — ready to paste directly into your GitHub wiki.</p>
+<html><head></head><body>
 <hr>
 <h1>Instagram Culture: Social Meanings of Follows, Blocks, Comments, Story Replies, Close Friends, and Tags</h1>
 <p>Instagram interactions form a non-verbal social language. Small actions carry symbolic meaning that people interpret as signs of interest, distance, attention, or emotional closeness.</p>
