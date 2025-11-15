@@ -6,11 +6,11 @@ Netiquette (“internet etiquette”) refers to the general guidelines of polite
 
 ### **Key Principles**
 
-1. **Be respectful** — words can spread fast and influence others.
-2. **Don’t shout** — avoid excessive ALL CAPS.
-3. **Stay on topic** — keep discussions relevant.
-4. **Don’t spam** — repeated or irrelevant posting disrupts conversation.
-5. **Give credit** — especially when sharing someone’s work.
+1. **Be respectful**  words can spread fast and influence others.
+2. **Don’t shout**  avoid excessive ALL CAPS.
+3. **Stay on topic**  keep discussions relevant.
+4. **Don’t spam** repeated or irrelevant posting disrupts conversation.
+5. **Give credit**  especially when sharing someone’s work.
 6. **Assume good intent** — text can be ambiguous; misunderstandings are common.
 
 Netiquette varies across platforms, but respect and clarity are universal values.
