@@ -1,20 +1,4 @@
 <html><head></head><body>
-<ul>
-<li>
-<p>Reddit definition and importance</p>
-</li>
-<li>
-<p>Subreddits and their microcultures</p>
-</li>
-<li>
-<p>NSFW content handling</p>
-</li>
-<li>
-<p>Reddit slang</p>
-</li>
-</ul>
-<p>Here’s a full Markdown implementation based on your HTML content and the additional sections we discussed:</p>
-<hr>
 <h1>Reddit Culture</h1>
 <p>Reddit is a massive network of user-created communities, known as <strong>subreddits</strong>, where people share content, discuss ideas, ask questions, and vote on posts and comments. It blends old-school forum structure with modern social media features. Unlike platforms driven by personal identity, Reddit is topic-centered, anonymous, and community-moderated.</p>
 <hr>
