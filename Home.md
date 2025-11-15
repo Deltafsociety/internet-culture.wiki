@@ -1,6 +1,6 @@
 # **Internet Culture Guide**
 
-Welcome to the Internet Culture Guide — an explanatory resource that breaks down the communication norms, behaviors, and cultural patterns that shape the online world.
+Welcome to the Internet Culture Guide, an explanatory resource that breaks down the communication norms, behaviors, and cultural patterns that shape the online world.
 
 Why This Guide Exists
 
