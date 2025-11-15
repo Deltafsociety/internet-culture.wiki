@@ -11,7 +11,7 @@ Netiquette (“internet etiquette”) refers to the general guidelines of polite
 3. **Stay on topic**  keep discussions relevant.
 4. **Don’t spam** repeated or irrelevant posting disrupts conversation.
 5. **Give credit**  especially when sharing someone’s work.
-6. **Assume good intent** — text can be ambiguous; misunderstandings are common.
+6. **Assume good intent**  text can be ambiguous; misunderstandings are common.
 
 Netiquette varies across platforms, but respect and clarity are universal values.
 
